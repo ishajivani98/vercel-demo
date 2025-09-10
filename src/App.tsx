@@ -4,7 +4,7 @@ function Home() {
   return (
     <section style={{  padding: "330px", textAlign: "center" }}>
       <h1>Hello, I'm Isha Jivani</h1>
-      <p>I'm a Frontend Developer & React Enthusiast</p>
+      <p>I'm a Frontend Developer </p>
     </section>
   );
 }
